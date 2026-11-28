@@ -1,0 +1,52 @@
+[
+    {
+        "name": "Ali Karimi",
+        "score": 10,
+        "profile": "/images/img-1.jpg"
+    },
+    {
+        "name": "Arman Mohammadi",
+        "score": 8,
+        "profile": "/images/img-2.jpg"
+    },
+    {
+        "name": "Reza Ahmadi",
+        "score": 5,
+        "profile": "/images/img-3.jpg"
+    },
+    {
+        "name": "Amir Hosseini",
+        "score": 20,
+        "profile": "/images/img-4.jpg"
+    },
+    {
+        "name": "Saman Ebrahimi",
+        "score": 48,
+        "profile": "/images/img-5.jpg"
+    },
+    {
+        "name": "Sara Ahmadi",
+        "score": 18,
+        "profile": "/images/img-6.jpg"
+    },
+    {
+        "name": "Nika Hosseini",
+        "score": 5,
+        "profile": "/images/img-7.jpg"
+    },
+    {
+        "name": "Yasmin Ebrahimi",
+        "score": 17,
+        "profile": "/images/img-8.jpg"
+    },
+    {
+        "name": "Ava Moradi",
+        "score": 19,
+        "profile": "/images/img-9.jpg"
+    },
+    {
+        "name": "Tara Sadeghi",
+        "score": 10,
+        "profile": "/images/img-10.jpg"
+    }
+]

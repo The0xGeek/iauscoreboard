@@ -19,7 +19,7 @@ export default function Home() {
   const others = ranked.filter((item) => item.rank > 3);
 
   return (
-    <div className="mt-2 md:mt-8 w-full px-2 md:px-0 md:w-1/2 flex flex-col gap-5 items-center">
+    <div className="mt-6 w-full px-2 md:px-0 md:w-1/2 flex flex-col gap-5 items-center">
       <div>
         <h1 className="uppercase text-xl font-black">Leaderboard</h1>
       </div>

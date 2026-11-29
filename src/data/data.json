@@ -1,52 +1,62 @@
 [
     {
         "name": "Ali Karimi",
-        "score": 10,
-        "profile": "/images/img-1.jpg"
+        "score": 1,
+        "profile": "/images/img-1.jpg",
+        "team": "Network"
     },
     {
         "name": "Arman Mohammadi",
-        "score": 8,
-        "profile": "/images/img-2.jpg"
+        "score": 2,
+        "profile": "/images/img-2.jpg",
+        "team": "Web Pentest"
     },
     {
-        "name": "Reza Ahmadi",
-        "score": 5,
-        "profile": "/images/img-3.jpg"
+        "name": "Shayan Sattari",
+        "score": 3,
+        "profile": "/images/img-3.jpg",
+        "team": "Network Pentest"
     },
     {
         "name": "Amir Hosseini",
-        "score": 20,
-        "profile": "/images/img-4.jpg"
+        "score": 4,
+        "profile": "/images/img-4.jpg",
+        "team": "Network"
     },
     {
         "name": "Saman Ebrahimi",
-        "score": 48,
-        "profile": "/images/img-5.jpg"
+        "score": 5,
+        "profile": "/images/img-5.jpg",
+        "team": "Web Pentest"
     },
     {
         "name": "Sara Ahmadi",
-        "score": 18,
-        "profile": "/images/img-6.jpg"
+        "score": 0,
+        "profile": "/images/img-6.jpg",
+        "team": "Network Pentest"
     },
     {
         "name": "Nika Hosseini",
-        "score": 5,
-        "profile": "/images/img-7.jpg"
+        "score": 0,
+        "profile": "/images/img-7.jpg",
+        "team": "Network"
     },
     {
         "name": "Yasmin Ebrahimi",
-        "score": 17,
-        "profile": "/images/img-8.jpg"
+        "score": 0,
+        "profile": "/images/img-8.jpg",
+        "team": "Web Pentest"
     },
     {
         "name": "Ava Moradi",
-        "score": 19,
-        "profile": "/images/img-9.jpg"
+        "score": 0,
+        "profile": "/images/img-9.jpg",
+        "team": "Network Pentest"
     },
     {
         "name": "Tara Sadeghi",
-        "score": 10,
-        "profile": "/images/img-10.jpg"
+        "score": 0,
+        "profile": "/images/img-10.jpg",
+        "team": "Network Pentest"
     }
 ]

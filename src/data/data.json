@@ -1,62 +1,108 @@
 [
-    {
-        "name": "Ali Karimi",
-        "score": 1,
-        "profile": "/images/img-1.jpg",
-        "team": "Network"
-    },
-    {
-        "name": "Arman Mohammadi",
-        "score": 2,
-        "profile": "/images/img-2.jpg",
-        "team": "Web Pentest"
-    },
-    {
-        "name": "Shayan Sattari",
-        "score": 3,
-        "profile": "/images/img-3.jpg",
-        "team": "Network Pentest"
-    },
-    {
-        "name": "Amir Hosseini",
-        "score": 4,
-        "profile": "/images/img-4.jpg",
-        "team": "Network"
-    },
-    {
-        "name": "Saman Ebrahimi",
-        "score": 5,
-        "profile": "/images/img-5.jpg",
-        "team": "Web Pentest"
-    },
-    {
-        "name": "Sara Ahmadi",
-        "score": 0,
-        "profile": "/images/img-6.jpg",
-        "team": "Network Pentest"
-    },
-    {
-        "name": "Nika Hosseini",
-        "score": 0,
-        "profile": "/images/img-7.jpg",
-        "team": "Network"
-    },
-    {
-        "name": "Yasmin Ebrahimi",
-        "score": 0,
-        "profile": "/images/img-8.jpg",
-        "team": "Web Pentest"
-    },
-    {
-        "name": "Ava Moradi",
-        "score": 0,
-        "profile": "/images/img-9.jpg",
-        "team": "Network Pentest"
-    },
-    {
-        "name": "Tara Sadeghi",
-        "score": 0,
-        "profile": "/images/img-10.jpg",
-        "team": "Network Pentest"
-    }
+  {
+    "name": "Amirmahdi Najafi",
+    "profile": "/images/profiles/nobody.jpg",
+    "team": "Web Hacking",
+    "activities": [
+        { "title": "Helped a teammate", "date": "2026-11-21", "points": 5 }
+    ]
+  },
+  {
+    "name": "Asal Shokuhmand",
+    "profile": "/images/profiles/nobody.jpg",
+    "team": "Network",
+    "activities": [
+        { "title": "Increased group interaction", "date": "2026-11-23", "points": 4 }
+    ]
+  },
+  {
+    "name": "Danial Mehrizi",
+    "profile": "/images/profiles/nobody.jpg",
+    "team": "Network",
+    "activities": [
+        { "title": "Attended the meeting", "date": "2026-11-20", "points": 2 }
+    ]
+  },
+  {
+    "name": "Shayan Sattari",
+    "profile": "/images/profiles/nobody.jpg",
+    "team": "Network Hacking",
+    "activities": [
+      { "title": "Did not attend the meeting", "date": "2026-11-20", "points": -4 },
+      { "title": "Helped a teammate", "date": "2026-11-25", "points": 5 }
+    ]
+  },
+  {
+    "name": "Romina Fattahi",
+    "profile": "/images/profiles/nobody.jpg",
+    "team": "Team A",
+    "activities": []
+  },
+  {
+    "name": "Niyayesh Khorsandi",
+    "profile": "/images/profiles/nobody.jpg",
+    "team": "Team A",
+    "activities": []
+  },
+  {
+    "name": "Hosna Hassani",
+    "profile": "/images/profiles/nobody.jpg",
+    "team": "Team A",
+    "activities": []
+  },
+  {
+    "name": "Hasti Kheradrosta",
+    "profile": "/images/profiles/nobody.jpg",
+    "team": "Team A",
+    "activities": []
+  },
+  {
+    "name": "Fatemeh Rahmati",
+    "profile": "/images/profiles/nobody.jpg",
+    "team": "Team A",
+    "activities": []
+  },
+  {
+    "name": "Melika Mousavi",
+    "profile": "/images/profiles/nobody.jpg",
+    "team": "Team A",
+    "activities": []
+  },
+  {
+    "name": "Fatemeh Azadkia",
+    "profile": "/images/profiles/nobody.jpg",
+    "team": "Team A",
+    "activities": []
+  },
+  {
+    "name": "Zahra Salehi",
+    "profile": "/images/profiles/nobody.jpg",
+    "team": "Team A",
+    "activities": []
+  },
+  {
+    "name": "Hora Keshavarz",
+    "score": 0,
+    "profile": "/images/profiles/nobody.jpg",
+    "team": "Team A",
+    "activities": []
+  },
+  {
+    "name": "Ariana Razmi",
+    "profile": "/images/profiles/nobody.jpg",
+    "team": "Team A",
+    "activities": []
+  },
+  {
+    "name": "Mahshid Sarlak",
+    "profile": "/images/profiles/nobody.jpg",
+    "team": "Team A",
+    "activities": []
+  },
+  {
+    "name": "Saba Rahmani",
+    "profile": "/images/profiles/nobody.jpg",
+    "team": "Team A",
+    "activities": []
+  }
 ]

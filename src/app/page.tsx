@@ -1,4 +1,6 @@
-import data from "@/data/data.json";
+import { data } from "@/lib/data";
+import { slugify } from "@/lib/slugify";
+import Link from "next/link";
 
 export default function Home() {
   const sorted = [...data].sort((a, b) => b.score - a.score);
@@ -28,7 +30,11 @@ export default function Home() {
         {top1.map(
           (item, _) =>
             item.score > 0 && (
-              <div className="flex items-center justify-between bg-[#D4AF37]/25 border border-[#D4AF37] px-4 py-2 rounded-xl">
+              <Link
+                key={slugify(item.name)}
+                href={`/user/${slugify(item.name)}`}
+                className="flex items-center justify-between bg-[#D4AF37]/25 border border-[#D4AF37] px-4 py-2 rounded-xl"
+              >
                 <div className="flex items-center gap-4">
                   <span className="text-[#D4AF37] font-bold">{item.rank}</span>
                   <div className="w-8 h-8 rounded-full border border-[#D4AF37] relative">
@@ -49,14 +55,18 @@ export default function Home() {
                   </div>
                 </div>
                 <span>{item.score}</span>
-              </div>
+              </Link>
             ),
         )}
 
         {top2.map(
           (item, _) =>
             item.score > 0 && (
-              <div className="flex items-center justify-between bg-[#BCC6CC]/25 border border-[#BCC6CC] px-4 py-2 rounded-xl">
+              <Link
+                key={slugify(item.name)}
+                href={`/user/${slugify(item.name)}`}
+                className="flex items-center justify-between bg-[#BCC6CC]/25 border border-[#BCC6CC] px-4 py-2 rounded-xl"
+              >
                 <div className="flex items-center gap-4">
                   <span className="text-[#BCC6CC] font-bold">{item.rank}</span>
                   <div className="w-8 h-8 rounded-full border border-[#BCC6CC] relative">
@@ -77,14 +87,18 @@ export default function Home() {
                   </div>
                 </div>
                 <span>{item.score}</span>
-              </div>
+              </Link>
             ),
         )}
 
         {top3.map(
           (item, _) =>
             item.score > 0 && (
-              <div className="flex items-center justify-between bg-[#CE8946]/25 border border-[#CE8946] px-4 py-2 rounded-xl">
+              <Link
+                key={slugify(item.name)}
+                href={`/user/${slugify(item.name)}`}
+                className="flex items-center justify-between bg-[#CE8946]/25 border border-[#CE8946] px-4 py-2 rounded-xl"
+              >
                 <div className="flex items-center gap-4">
                   <span className="text-[#CE8946] font-bold">{item.rank}</span>
                   <div className="w-8 h-8 rounded-full border border-[#CE8946] relative">
@@ -105,12 +119,16 @@ export default function Home() {
                   </div>
                 </div>
                 <span>{item.score}</span>
-              </div>
+              </Link>
             ),
         )}
 
         {others.map((item, _) => (
-          <div className="flex items-center justify-between bg-[#202020]/25 border border-[#202020] px-4 py-2 rounded-xl">
+          <Link
+            key={slugify(item.name)}
+            href={`/user/${slugify(item.name)}`}
+            className="flex items-center justify-between bg-[#202020]/25 border border-[#202020] px-4 py-2 rounded-xl"
+          >
             <div className="flex items-center gap-4">
               <span className="text-[#505050] font-bold">
                 {item.score == 0 ? "-" : item.rank}
@@ -126,7 +144,7 @@ export default function Home() {
               </div>
             </div>
             <span>{item.score}</span>
-          </div>
+          </Link>
         ))}
       </div>
     </div>

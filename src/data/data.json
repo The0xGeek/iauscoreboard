@@ -1,42 +1,11 @@
 [
   {
-    "name": "Amirmahdi Najafi",
-    "profile": "/images/profiles/nobody.jpg",
-    "team": "Web Hacking",
-    "activities": [
-        { "title": "Helped a teammate", "date": "2026-11-21", "points": 5 }
-    ]
-  },
-  {
-    "name": "Asal Shokuhmand",
-    "profile": "/images/profiles/nobody.jpg",
-    "team": "Network",
-    "activities": [
-        { "title": "Increased group interaction", "date": "2026-11-23", "points": 4 }
-    ]
-  },
-  {
-    "name": "Danial Mehrizi",
-    "profile": "/images/profiles/nobody.jpg",
-    "team": "Network",
-    "activities": [
-        { "title": "Attended the meeting", "date": "2026-11-20", "points": 2 }
-    ]
-  },
-  {
-    "name": "Shayan Sattari",
-    "profile": "/images/profiles/nobody.jpg",
-    "team": "Network Hacking",
-    "activities": [
-      { "title": "Did not attend the meeting", "date": "2026-11-20", "points": -4 },
-      { "title": "Helped a teammate", "date": "2026-11-25", "points": 5 }
-    ]
-  },
-  {
     "name": "Romina Fattahi",
     "profile": "/images/profiles/nobody.jpg",
     "team": "Team A",
-    "activities": []
+    "activities": [
+      { "title": "Submit Activity Report", "date": "2026-12-06", "points": 1 }
+    ]
   },
   {
     "name": "Niyayesh Khorsandi",
@@ -49,6 +18,14 @@
     "profile": "/images/profiles/nobody.jpg",
     "team": "Team A",
     "activities": []
+  },
+  {
+    "name": "Alireza Bakhtiari",
+    "profile": "/images/profiles/nobody.jpg",
+    "team": "Team A",
+    "activities": [
+      { "title": "Submit Activity Report", "date": "2026-12-06", "points": 1 }
+    ]
   },
   {
     "name": "Hasti Kheradrosta",
@@ -78,7 +55,17 @@
     "name": "Zahra Salehi",
     "profile": "/images/profiles/nobody.jpg",
     "team": "Team A",
-    "activities": []
+    "activities": [
+      { "title": "Submit Activity Report", "date": "2026-12-06", "points": 1 }
+    ]
+  },
+  {
+    "name": "Danial Rashvand",
+    "profile": "/images/profiles/nobody.jpg",
+    "team": "Team A",
+    "activities": [
+      { "title": "Submit Activity Report", "date": "2026-12-06", "points": 1 }
+    ]
   },
   {
     "name": "Hora Keshavarz",

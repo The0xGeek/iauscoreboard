@@ -54,7 +54,7 @@ export default function Home() {
                     <span className="text-[10px] opacity-50">{item.team}</span>
                   </div>
                 </div>
-                <span>{item.score}</span>
+                <span className="font-bold text-sm">{item.score}</span>
               </Link>
             ),
         )}

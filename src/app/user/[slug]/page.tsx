@@ -88,7 +88,7 @@ export default async function UserPage({
                   </div>
 
                   <span
-                    className={`text-sm font-bold ${isPositive ? "text-green-500" : isNegative ? "text-red-500" : ""}`}
+                    className={`text-xs font-bold ${isPositive ? "text-green-500" : isNegative ? "text-red-500" : ""}`}
                   >
                     {isPositive ? `+${activity.points}` : activity.points}{" "}
                     <span className="font-normal">points</span>

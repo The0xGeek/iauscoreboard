@@ -4,21 +4,25 @@
     "profile": "/images/profiles/nobody.jpg",
     "team": "Team A",
     "activities": [
-      { "title": "Submit Activity Report", "date": "2026-12-06", "points": 1 }
+      { "title": "Submit Activity Report", "date": "2026-12-06", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-07", "points": 1 }
     ]
   },
   {
     "name": "Niyayesh Khorsandi",
     "profile": "/images/profiles/nobody.jpg",
     "team": "Team A",
-    "activities": []
+    "activities": [
+      { "title": "Submit Activity Report", "date": "2026-12-07", "points": 1 }
+    ]
   },
   {
     "name": "Hosna Hassani",
     "profile": "/images/profiles/nobody.jpg",
     "team": "Team A",
     "activities": [
-      { "title": "Submit Activity Report", "date": "2026-12-05", "points": 1 }
+      { "title": "Submit Activity Report", "date": "2026-12-05", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-06", "points": 1 }
     ]
   },
   {
@@ -48,7 +52,8 @@
     "team": "Team A",
     "activities": [
       { "title": "Submit Activity Report", "date": "2026-12-05", "points": 1 },
-      { "title": "Submit Activity Report", "date": "2026-12-06", "points": 1 }
+      { "title": "Submit Activity Report", "date": "2026-12-06", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-07", "points": 1 }
     ]
   },
   {
@@ -79,7 +84,9 @@
     "score": 0,
     "profile": "/images/profiles/nobody.jpg",
     "team": "Team A",
-    "activities": []
+    "activities": [
+      { "title": "Submit Activity Report", "date": "2026-12-07", "points": 1 }
+    ]
   },
   {
     "name": "Ariana Razmi",
@@ -91,7 +98,9 @@
     "name": "Mahshid Sarlak",
     "profile": "/images/profiles/nobody.jpg",
     "team": "Team A",
-    "activities": []
+    "activities": [
+      { "title": "Submit Activity Report", "date": "2026-12-07", "points": 1 }
+    ]
   },
   {
     "name": "Saba Rahmani",

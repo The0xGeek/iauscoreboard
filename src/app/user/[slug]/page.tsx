@@ -99,7 +99,7 @@ export default async function UserPage({
         )}
       </div>
 
-      <Link href={"/"} className="mt-10">
+      <Link href={"/"} className="my-10">
         ← Leaderboard
       </Link>
     </div>

@@ -8,7 +8,13 @@
       { "title": "Submit Activity Report", "date": "2026-12-07", "points": 1 },
       { "title": "Submit Activity Report", "date": "2026-12-08", "points": 1 },
       { "title": "Submit Activity Report", "date": "2026-12-09", "points": 1 },
-      { "title": "Submit Activity Report", "date": "2026-12-10", "points": 1 }
+      { "title": "Submit Activity Report", "date": "2026-12-10", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-12", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-13", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-14", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-15", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-16", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-17", "points": 1 }
     ]
   },
   {
@@ -28,7 +34,12 @@
       { "title": "Submit Activity Report", "date": "2026-12-05", "points": 1 },
       { "title": "Submit Activity Report", "date": "2026-12-06", "points": 1 },
       { "title": "Submit Activity Report", "date": "2026-12-07", "points": 1 },
-      { "title": "Submit Activity Report", "date": "2026-12-08", "points": 1 }
+      { "title": "Submit Activity Report", "date": "2026-12-08", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-12", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-13", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-14", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-16", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-17", "points": 1 }
     ]
   },
   {
@@ -38,7 +49,13 @@
     "activities": [
       { "title": "Submit Activity Report", "date": "2026-12-05", "points": 1 },
       { "title": "Submit Activity Report", "date": "2026-12-06", "points": 1 },
-      { "title": "Submit Activity Report", "date": "2026-12-08", "points": 1 }
+      { "title": "Submit Activity Report", "date": "2026-12-08", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-11", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-12", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-13", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-14", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-15", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-16", "points": 1 }
     ]
   },
   {
@@ -63,7 +80,13 @@
       { "title": "Submit Activity Report", "date": "2026-12-07", "points": 1 },
       { "title": "Submit Activity Report", "date": "2026-12-08", "points": 1 },
       { "title": "Submit Activity Report", "date": "2026-12-09", "points": 1 },
-      { "title": "Submit Activity Report", "date": "2026-12-10", "points": 1 }
+      { "title": "Submit Activity Report", "date": "2026-12-10", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-11", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-12", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-13", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-15", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-16", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-17", "points": 1 }
     ]
   },
   {
@@ -80,7 +103,13 @@
       { "title": "Submit Activity Report", "date": "2026-12-05", "points": 1 },
       { "title": "Submit Activity Report", "date": "2026-12-06", "points": 1 },
       { "title": "Submit Activity Report", "date": "2026-12-07", "points": 1 },
-      { "title": "Submit Activity Report", "date": "2026-12-08", "points": 1 }
+      { "title": "Submit Activity Report", "date": "2026-12-08", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-12", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-13", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-14", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-15", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-16", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-17", "points": 1 }
     ]
   },
   {
@@ -91,7 +120,13 @@
       { "title": "Submit Activity Report", "date": "2026-12-06", "points": 1 },
       { "title": "Submit Activity Report", "date": "2026-12-07", "points": 1 },
       { "title": "Submit Activity Report", "date": "2026-12-08", "points": 1 },
-      { "title": "Submit Activity Report", "date": "2026-12-09", "points": 1 }
+      { "title": "Submit Activity Report", "date": "2026-12-09", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-10", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-11", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-13", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-14", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-15", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-16", "points": 1 }
     ]
   },
   {
@@ -104,14 +139,25 @@
       { "title": "Submit Activity Report", "date": "2026-12-07", "points": 1 },
       { "title": "Submit Activity Report", "date": "2026-12-08", "points": 1 },
       { "title": "Submit Activity Report", "date": "2026-12-09", "points": 1 },
-      { "title": "Submit Activity Report", "date": "2026-12-10", "points": 1 }
+      { "title": "Submit Activity Report", "date": "2026-12-10", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-11", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-14", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-15", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-16", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-17", "points": 1 }
     ]
   },
   {
     "name": "Ariana Razmi",
     "profile": "/images/profiles/nobody.jpg",
     "team": "Team A",
-    "activities": []
+    "activities": [
+      { "title": "Submit Activity Report", "date": "2026-12-13", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-14", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-15", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-16", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-17", "points": 1 }
+    ]
   },
   {
     "name": "Mahshid Sarlak",
@@ -129,7 +175,13 @@
       { "title": "Submit Activity Report", "date": "2026-12-05", "points": 1 },
       { "title": "Submit Activity Report", "date": "2026-12-07", "points": 1 },
       { "title": "Submit Activity Report", "date": "2026-12-09", "points": 1 },
-      { "title": "Submit Activity Report", "date": "2026-12-10", "points": 1 }
+      { "title": "Submit Activity Report", "date": "2026-12-10", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-11", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-12", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-13", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-14", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-15", "points": 1 },
+      { "title": "Submit Activity Report", "date": "2026-12-17", "points": 1 }
     ]
   },
   {
